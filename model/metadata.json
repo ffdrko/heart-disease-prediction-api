@@ -1,0 +1,24 @@
+{
+  "model_type": "RandomForestClassifier",
+  "pipeline": "SimpleImputer(median) -> RandomForestClassifier(n_estimators=300, random_state=42)",
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "target": "target",
+  "dataset_rows": 1025,
+  "dataset_source": "https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset",
+  "holdout_accuracy": 1.0,
+  "note": "Holdout accuracy measured on a 20% stratified split before refitting on all rows."
+}

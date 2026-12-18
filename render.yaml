@@ -1,0 +1,10 @@
+# Optional Render Blueprint. You can either use this file
+# (Render dashboard -> New -> Blueprint) or create the Web Service
+# manually with Environment = Docker, Dockerfile at the repo root.
+services:
+  - type: web
+    name: heart-disease-api
+    env: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
