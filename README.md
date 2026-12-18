@@ -29,6 +29,9 @@ render.yaml        # optional Render Blueprint
 - **Target:** `target` — 1 = heart disease present, 0 = absent
 - **Features:** `age, sex, cp, trestbps, chol, fbs, restecg, thalach, exang, oldpeak, slope, ca, thal`
 - **Saved with:** joblib to `model/heart_model.joblib`
+- **Holdout accuracy:** 1.00 on a 20% stratified split (see `model/metadata.json`).
+  This is inflated because the 1025-row Kaggle file contains many duplicate
+  rows that leak across a random split — accuracy is not the focus of this assignment.
 
 Retrain at any time:
 
